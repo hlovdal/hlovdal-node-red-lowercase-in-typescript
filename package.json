@@ -64,7 +64,7 @@
     "@types/node-red": "^1.3.5",
     "@types/node-red-node-test-helper": "^0.3.5",
     "@typescript-eslint/eslint-plugin": "^8.75.0",
-    "@typescript-eslint/parser": "^8.75.0",
+    "@typescript-eslint/parser": "^8.76.0",
     "concurrently": "^10.1.0",
     "cpy-cli": "^7.0.0",
     "cypress": "^16.5.1",
